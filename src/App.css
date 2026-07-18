@@ -1,0 +1,28 @@
+body {
+  margin: 30px;
+ height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #76ABAE;
+}
+
+.App {
+    /* height: 700px; */
+    width: 400px;
+    border: 5px solid black;
+    border-radius: 20px;
+    text-align: center;
+    margin: 20px;
+}
+.boxInput{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 20px;
+    /* align-items: center; */
+    gap: 30px;
+   
+}
+input{
+    width: 150px;
+}

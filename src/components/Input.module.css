@@ -1,0 +1,43 @@
+.inputCard {
+    width: 160px;
+  height: 170px;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+gap: 20px;
+  transition: 0.3s;
+}
+
+.inputCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(19, 19, 19, 0.2);
+}
+input{
+    outline: none;
+    margin-top: 30px;
+    border: 0px solid rgb(7, 6, 6);
+    height: 70px;
+    font-size: 35px;
+    text-align: center;
+    
+}
+.inputCard input::placeholder {
+  color: #bbb;
+}
+
+p {
+  margin-top: 0px;
+  font-size: 25px;
+  color: #000000;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

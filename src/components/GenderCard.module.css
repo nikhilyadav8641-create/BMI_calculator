@@ -1,0 +1,81 @@
+/* .genderCard {
+  width: 160px;
+  height: 170px;
+  background: white;
+  border: 2px solid black;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  transition: transform 0.3s;
+}
+
+.genderCard:hover {
+  transform: translateY(-5px);
+}
+.gender{
+  font-size: 60px;
+  cursor: pointer;
+  transition: transform 0.3s;
+} */
+ .genderContainer {
+  width: 160px;
+  height: 170px;
+  background: white;
+  border: 2px solid black;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  transition: transform 0.3s;
+}
+.iconRow {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  width: 60px;
+  height:60px;
+  background: #2b2b3c;
+  border-radius: 15px;
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.active {
+  background: #ff4d6d;
+  box-shadow: 0 0 20px rgba(255, 77, 109, 0.5);
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+h3{
+  font-size: 19px;
+}
