@@ -32,6 +32,30 @@ function App() {
     if (!height || !weight) return 0;
     return (weight / (heightInMeter * heightInMeter)).toFixed(2);
   };
+   const [result,setResult]=useState(null)
+
+  const [calculated,setCalculated]=useState(false)
+  const buttonClicked = (event) =>{
+    if(calculated)
+    {
+      setAge("")
+      setGender("")
+      setHeight("")
+      setWeight("")
+      setResult(null)
+      setCalculated(false)
+    }
+      const bmi = bmiCalculate(weight, height);
+  const getbmi = getBMIInfo(Number(bmi));
+
+  setResult({
+    bmi,
+    category: getbmi.category,
+    message: getbmi.message,
+    color:getbmi.color,
+  });
+  setCalculated(true)
+  }
   function getBMIInfo(bmi) {
     if (bmi < 18.5) {
       return {
@@ -63,29 +87,11 @@ function App() {
       message: "Consider consulting a healthcare professional.",
     };
   }
-  const [result,setResult]=useState(null)
-
-  const [calculated,setCalculated]=useState(false)
-  const buttonClicked = (event) =>{
-    if(calculated)
-    {
-      setAge("")
-      setGender("")
-      setHeight("")
-      setWeight("")
-      setResult(null)
-      setCalculated(false)
-    }
-      const bmi = bmiCalculate(weight, height);
-  const getbmi = getBMIInfo(Number(bmi));
-
-  setResult({
-    bmi,
-    category: getbmi.category,
-    message: getbmi.message,
-    color:getbmi.color,
-  });
-  setCalculated(true)
+  const noInput = (age,weight,height)=>{
+    if(age===0 || age ==="" && weight ===0  || weight==="" && height ===0 ||height==="")
+      return "Enter the valid Inputs"
+    else
+      return ""
   }
   return (
     <div className="App">
@@ -102,7 +108,7 @@ function App() {
         message={result?.message}
         color={result?.color}
       ></ResultCard>
-      <Button onClick={buttonClicked} text={calculated?"Calculate again" :"Calculate BMI"}></Button>
+      <Button onClick={buttonClicked} text={calculated?"Calculate again" :"Calculate BMI"} noInput={noInput}></Button>
     </div>
   );
 }

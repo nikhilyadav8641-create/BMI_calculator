@@ -1,8 +1,11 @@
 
 import style from "./Button.module.css"
-const Button =  ({onClick,text}) =>{
+const Button =  ({onClick,text,bmi,noInput}) =>{
     return (
-        <button type="button" className={`btn btn-success ${style.calBtn}`} onClick={onClick}  >{text}</button>
+        <div>
+            {/* {bmi?"":<h2>Enter the inputs</h2>} */}
+        <button type="button" className={`btn btn-success ${style.calBtn}`} onClick={onClick} >{text}</button>
+        </div>
     )
 }
 export default Button

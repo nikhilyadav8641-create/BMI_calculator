@@ -1,7 +1,7 @@
 import style from "./Input.module.css"
-const Input = ({unit,onChange}) =>{
+const Input = ({value,unit,onChange}) =>{
     return <div className={style.inputCard}>
-    <input type="number"  onChange={onChange}/>
+    <input type="number" value={value} onChange={onChange}/>
     <p> in {unit}</p>
     </div>
 }
